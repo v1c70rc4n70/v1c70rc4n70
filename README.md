@@ -7,4 +7,3 @@ Desarrollo **full-stack** y **seguridad**.
 
 #### Proyectos públicos
 - **[firma-dnie](https://github.com/v1c70rc4n70/firma-dnie)** — firma PDF con el DNI electrónico, en local (beta, no oficial).
-- **[secretos_1pass](https://github.com/v1c70rc4n70/secretos_1pass)** — MVP de gestor de secretos cifrado (Electron).
